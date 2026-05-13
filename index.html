@@ -1,66 +1,15 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IswoxX | Tools & AI</title>
+    <meta charset="UTF-8"><title>IswoxX | Tools</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
-        body { background-color: #0c0c0c; color: #ffffff; font-family: 'Plus Jakarta Sans', sans-serif; }
-        .nav-blur { background: rgba(12, 12, 12, 0.8); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
-        .tool-card { background: linear-gradient(180deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0) 100%); border: 1px solid rgba(255, 255, 255, 0.05); border-radius: 16px; transition: 0.3s; }
-        .tool-card:hover { border-color: #10b981; transform: translateY(-4px); }
-        .btn-buy { background: #10b981; color: white; font-weight: 700; padding: 12px; width: 100%; border-radius: 10px; text-align: center; display: inline-block; }
-    </style>
 </head>
-<body>
-    <nav class="nav-blur sticky top-0 z-50 px-6 py-4">
-        <div class="max-w-7xl mx-auto flex justify-between items-center">
-            <a href="index.html" class="text-xl font-bold tracking-tighter italic">ISWOX<span class="text-emerald-500">X</span></a>
-            <div class="flex gap-8 items-center text-sm font-medium">
-                <a href="index.html" class="text-gray-400 hover:text-white">Home</a>
-                <a href="streaming.html" class="text-gray-400 hover:text-white">Streaming</a>
-                <a href="tools.html" class="text-white">Tools</a>
-            </div>
-        </div>
-    </nav>
-
-    <main class="max-w-7xl mx-auto px-6 py-16">
-        <h1 class="text-4xl font-extrabold mb-12">Outils & Intelligence Artificielle</h1>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <!-- CHATGPT -->
-            <div class="tool-card p-8 flex flex-col">
-                <i class="fas fa-robot text-emerald-500 text-3xl mb-6"></i>
-                <h3 class="text-xl font-bold mb-2">ChatGPT Plus</h3>
-                <p class="text-gray-500 text-sm mb-8">Accès GPT-4o, DALL-E et Analyse de données.</p>
-                <div class="mt-auto">
-                    <div class="text-2xl font-black mb-4">2,95€</div>
-                    <a href="https://discord.gg/3qd3ptx8" class="btn-buy">Commander</a>
-                </div>
-            </div>
-            <!-- CAPCUT -->
-            <div class="tool-card p-8 flex flex-col">
-                <i class="fas fa-video text-white text-3xl mb-6"></i>
-                <h3 class="text-xl font-bold mb-2">CapCut Pro</h3>
-                <p class="text-gray-500 text-sm mb-8">Montage vidéo sans limites sur PC/Mobile.</p>
-                <div class="mt-auto">
-                    <div class="text-2xl font-black mb-4">0,99€</div>
-                    <a href="https://discord.gg/3qd3ptx8" class="btn-buy">Commander</a>
-                </div>
-            </div>
-            <!-- CANVA -->
-            <div class="tool-card p-8 flex flex-col">
-                <i class="fas fa-palette text-blue-400 text-3xl mb-6"></i>
-                <h3 class="text-xl font-bold mb-2">Canva Pro</h3>
-                <p class="text-gray-500 text-sm mb-8">Éléments premium et kit de marque illimité.</p>
-                <div class="mt-auto">
-                    <div class="text-2xl font-black mb-4">1,00€</div>
-                    <a href="https://discord.gg/3qd3ptx8" class="btn-buy">Commander</a>
-                </div>
-            </div>
-        </div>
-    </main>
+<body class="bg-[#0c0c0c] text-white p-10">
+    <h1 class="text-4xl font-black italic mb-10">TOOLS</h1>
+    <div class="space-y-4 max-w-md">
+        <div class="bg-white/5 p-4 rounded-xl flex justify-between"><span>Canva Pro</span><b>1,00€</b></div>
+        <div class="bg-white/5 p-4 rounded-xl flex justify-between"><span>CapCut Pro</span><b>0,99€</b></div>
+    </div>
+    <a href="https://mtxisma.github.io/" class="mt-10 inline-block text-gray-500">← Retour</a>
 </body>
 </html>
